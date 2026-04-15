@@ -63,10 +63,9 @@ window.addEventListener("load", function () {
     ease: Expo.easeInOut,
     onComplete: function () {
       document.querySelector(".loader__body").style.display = "none";
-    }
+    },
   });
 });
-
 
 document.addEventListener("contextmenu", function (e) {
   console.log(e);
